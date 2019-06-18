@@ -6,7 +6,7 @@ Proyecto que implementa el framework de Mozilla a-frame, construido para experie
 Documentación: https://aframe.io/docs/0.9.0/introduction/
 
 
-# Instalación hecha con:
+# Instalación :
 
 $ rm -R node_modules
 
@@ -15,8 +15,6 @@ $ npm install aframe
 #### después del && es opcional
 
 $ npm install -g angle && angle initscene 
-
-#### después del && es opcional
 
 $ npm install -g live-server && live-server 
 
