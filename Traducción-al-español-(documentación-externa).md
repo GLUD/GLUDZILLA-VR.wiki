@@ -17,6 +17,7 @@ Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener
     </a-scene>
   </body>
 </html>
+``` 
 
 La página de instalación te puede dar mas opciones para empezar con A-frame. Para empezar a aprender como puedes usar este framework, puedes mirar la Escuela de A-Frame para empezar paso por paso de una forma más gráfica y visual, lo puedes usar también para complementar la guía actual.
 
