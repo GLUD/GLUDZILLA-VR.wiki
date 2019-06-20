@@ -1,6 +1,6 @@
 # Inicia con A-Frame
 
-Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener que instalar ninguna aplicación adicional. Un buen lugar para comenzar con el desarrollo con esta herramienta es con el ejemplo que realizamos con glitch, que es un editor de código en la web que permite el desarrollo de forma gratuita. También de forma alternativa se puede crear un archivo .html e incluir en el <head> el CDN de A-Frame.
+Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener que instalar ninguna aplicación adicional. Un buen lugar para comenzar con el desarrollo con esta herramienta es con el ejemplo que realizamos con glitch, que es un editor de código en la web que permite el desarrollo de forma gratuita. También de forma alternativa se puede crear un archivo .html e incluir en el `<head>` CDN de A-Frame.
 
 ```html
 <html>
