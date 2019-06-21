@@ -42,7 +42,7 @@ A-Frame entre [Supermedium](https://supermedium.com), A-Frame fue desarrollado p
 ser un fácil pero poderosa forma para el desarrollo de contenido orientado a la Realidad Virtual. Como un  [proyecto de codigo abierto][github], A-Frame ha crecido para ser una de las [comunidades mas grandes de realidad virtual][community].
 
 A-Frame soporta los diferentes cascos VR tales como Vive, Rift, Windows Mixed Reality,
-Daydream, GearVR, Cardboard, Oculus Go, e incluso se puede utilizar para la realidad aumentada.  Aunque A-Frame soporta el  espectro, A-Frame tiene como objetivo definir una experiencia de realidad virtual que va  mas allá de  lo básico con contenido de 360&deg;, logrando un control total de el uso de controles y seguimiento de la posición del objeto que se cuestione.
+Daydream, GearVR, Cardboard, Oculus Go, e incluso se puede utilizar para la realidad aumentada.  Aunque A-Frame soporta el  espectro, A-Frame tiene como objetivo definir una experiencia de realidad virtual que va  mas allá de  lo básico con contenido de 360&deg;, logrando un control total de el uso de controles y seguimiento de la posición del objeto que se cuestión.
 
 <div class="docs-introduction-examples">
   <a href="https://supermedium.com/supercraft">
