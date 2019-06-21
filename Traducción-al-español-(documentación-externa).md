@@ -1,6 +1,8 @@
 # Inicia con A-Frame
 
-Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener que instalar ninguna aplicación adicional. Un buen lugar para comenzar con el desarrollo con esta herramienta es con el ejemplo que realizamos con glitch, que es un editor de código en la web que permite el desarrollo de forma gratuita. También de forma alternativa se puede crear un archivo .html e incluir en el `<head>` CDN de A-Frame.
+[glitch]: http://glitch.com/~aframe
+
+Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener que instalar ninguna aplicación adicional. Un buen lugar para comenzar con el desarrollo con esta herramienta es con el ejemplo que realizamos con **[Glitch][glitch]**, que es un editor de código en la web que permite el desarrollo de forma gratuita. También de forma alternativa se puede crear un archivo .html e incluir en el `<head>` CDN de A-Frame.
 
 ```html
 <html>
@@ -19,37 +21,75 @@ Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener
 </html>
 ``` 
 
-La página de instalación te puede dar mas opciones para empezar con A-frame. Para empezar a aprender como puedes usar este framework, puedes mirar la Escuela de A-Frame para empezar paso por paso de una forma más gráfica y visual, lo puedes usar también para complementar la guía actual.
+[Instalación]: ./installation.md
+[Escuela de A-Frame]: https://aframe.io/school/
+
+La página de  [Instalación] te puede dar mas opciones para empezar con A-frame. Para empezar a aprender como puedes usar este framework, puedes mirar la [Escuela de A-Frame] para empezar paso por paso de una forma más gráfica y visual, lo puedes usar también para complementar la guía actual.
 
 # ¿Qué es A-Frame?
+[github]: https://github.com/aframevr/
+[community]: https://aframe.io/community/
 
-A-Frame es un framework para construir experiencias basadas en la realidad virtual (RV). A-Frame esta basado en html, permitiendo que este framework  
+![A-Frame](https://cloud.githubusercontent.com/assets/674727/25392020/6f011d10-298c-11e7-845e-c3c5baebd14d.jpg)
+
+:a:-Frame Es un framework orientado hacia la web que permite al usuario construir experiencias con realidad virtual.
+A-Frame se basa en la estructura de HTML, haciendo que este sea más simple para empezar. Pero A-Frame
+no es solo un gráficador de escenas en 3D o a lenguaje de etiquetas; el núcleo del framework es muy poderoso el paradigma Entidad-Componente ya que provee una paradigma apto para declarar, extender, y
+con una estructura modificable en el [three.js].
+
+Originalmente fue concebido en una colaboración entre Mozilla y ahora mantenido por los co-creadores de
+A-Frame entre [Supermedium](https://supermedium.com), A-Frame fue desarrollado para
+ser un fácil pero poderosa forma para el desarrollo de contenido orientado a la Realidad Virtual. Como un  [proyecto de codigo abierto][github], A-Frame ha crecido para ser una de las [comunidades mas grandes de realidad virtual][community].
+
+A-Frame soporta los diferentes cascos VR tales como Vive, Rift, Windows Mixed Reality,
+Daydream, GearVR, Cardboard, Oculus Go, e incluso se puede utilizar para la realidad aumentada.  Aunque A-Frame soporta el  espectro, A-Frame tiene como objetivo definir una experiencia de realidad virtual que va  mas allá de  lo básico con contenido de 360&deg;, logrando un control total de el uso de controles y seguimiento de la posición del objeto que se cuestione.
+
+<div class="docs-introduction-examples">
+  <a href="https://supermedium.com/supercraft">
+    <img alt="Supercraft" target="_blank" src="https://user-images.githubusercontent.com/674727/41085457-f5429566-69eb-11e8-92e5-3210e4c6c4a0.gif" height="190" width="32%">
+  </a>
+  <a href="https://aframe.io/a-painter/?url=https://ucarecdn.com/962b242b-87a9-422c-b730-febdc470f203/">
+    <img alt="A-Painter" target="_blank" src="https://cloud.githubusercontent.com/assets/674727/24531388/acfc3dda-156d-11e7-8563-5bd75252f70f.gif" height="190" width="32%">
+  </a>
+  <a href="https://supermedium.com">
+    <img alt="Supermedium" target="_blank" src="https://user-images.githubusercontent.com/674727/37294616-7212cd20-25d3-11e8-9e7f-c0c61074f1e0.png" height="190" width="32%">
+  </a>
+  <a href="https://aframe.io/a-blast/">
+    <img alt="A-Blast" target="_blank" src="https://cloud.githubusercontent.com/assets/674727/24531440/0336e66e-156e-11e7-95c2-f2e6ebc0393d.gif" height="190" width="32%">
+  </a>
+  <a href="https://aframe.io/a-saturday-night/">
+    <img alt="A-Saturday-Night" target="_blank" src="https://cloud.githubusercontent.com/assets/674727/24531477/44272daa-156e-11e7-8ef9-d750ed430f3a.gif" height="190" width="32%">
+  </a>
+  <a href="https://github.com/googlecreativelab/webvr-musicalforest">
+    <img alt="Musical Forest by @googlecreativelab" target="_blank" src="https://cloud.githubusercontent.com/assets/674727/25109861/b8e9ec48-2394-11e7-8f2d-ea1cd9df69c8.gif" height="190" width="32%">
+  </a>
+</div>
 
 
 ## Features
 
-:eyeglasses: **Realidad Virtual Hecho simple like symbol**: Solo deja en una etiqueta `<script>` y `<a-scene>`.
-A-Frame manejará plantillas 3D, set de realidad virtual ,  controles por defecto. Nada para instalar, no hay pasos de construcción.
+:eyeglasses: **Realidad Virtual lo hace todo más simple **: Con tan solo poner dentro del `<script>` la etiqueta `<a-scene>`.
+A-Frame puede crear un escenario 3D, una instalación de Realidad Virtual, y unos controles predeterminados. Nada de instalar, ni procesos de construcción.
 
-:heart: **HTML Declarativo**: HTML es facil para leer, entender, y copiar-y-pegar. Estando basado en el top de HTML, A-Frame es accesible para todos: desarrolladores web, entusiastas de Realidad Virtual, artistas, diseñadres, educadores, fabricantes, niños.
+:heart: **HTML Declarativo**: El lenguaje HTML es fácil de leer, entender, y realizar una copia y pegado mas simple. ya que es basado en HTML, A-Frame es accesible para todos:
+desarrolladores web, entusiastas de Realidad Virtual, artistas, diseñadores, educadores, creadores y niños.
 
-:electric_plug: **Arquitectura entidad-componente**: A-Frame es un framework poderoso
-[three.js] , que proporciona una estructura entidad-componente [ecs] declarativa, reusable, componible, reusable
-[entity-component structure][ecs]. HTML is just the tip of the iceberg;
-developers have unlimited access to JavaScript, DOM APIs, three.js, WebVR, and
+:electric_plug: **Arquitectura Entidad-Componente**: A-Frame es un poderoso
+[three.js] framework, dando una semántica declarativa, manejable, re utilizable
+[arquitectura entidad-componente][ecs]. HTML es solo la punta del iceberg;
+los desarrolladores tienen acceso ilimitado al JavaScript, DOM APIs, three.js, WebVR, y
 WebGL.
 
-:globe_with_meridians: **Cross-Platform VR**: Build VR applications for Vive,
-Rift, Windows Mixed Reality, Daydream, GearVR, and Cardboard with support for
-all respective controllers. Don't have a headset or controllers? No problem!
-A-Frame still works on standard desktop and smartphones.
+:globe_with_meridians: **Plataforma cruzada Realidad Virtual**: La construcción de aplicaciones con Realidad Virtual  para Vive, Rift, Windows Mixed Reality, Daydream, GearVR, y tarjetas con soporte para
+todos los respectivos controles. Si no tienes estos artilugios? No hay problema!
+A-Frame también trabaja en entornos de web de escritorios y teléfonos inteligentes.
 
 [ecs]: ./entity-component-system.md
 
 [A-Painter]: https://github.com/aframevr/a-painter
 [Tilt Brush]: https://www.tiltbrush.com/
 
-:zap: **Performance**: A-Frame is optimized from the ground up for WebVR. While
+:zap: **Rendimiento**: A-Frame está optimizado para el ground up for WebVR. While
 A-Frame uses the DOM, its elements don't touch the browser layout engine. 3D
 object updates are all done in memory with little garbage and overhead. The most
 interactive and large scale WebVR applications have been done in A-Frame
