@@ -28,16 +28,13 @@ A-Frame es un framework para construir experiencias basadas en la realidad virtu
 
 ## Features
 
-:eyeglasses: **Realidad Virtual lo hace todo más simple like symbol**: Just drop in a `<script>` tag and `<a-scene>`.
-A-Frame will handle 3D boilerplate, VR setup, and default controls. Nothing to
-install, no build steps.
+:eyeglasses: **Realidad Virtual Hecho simple like symbol**: Solo deja en una etiqueta `<script>` y `<a-scene>`.
+A-Frame manejará plantillas 3D, set de realidad virtual ,  controles por defecto. Nada para instalar, no hay pasos de construcción.
 
-:heart: **Declarative HTML**: HTML is easy to read, understand, and
-copy-and-paste. Being based on top of HTML, A-Frame is accessible to everyone:
-web developers, VR enthusiasts, artists, designers, educators, makers, kids.
+:heart: **HTML Declarativo**: HTML es facil para leer, entender, y copiar-y-pegar. Estando basado en el top de HTML, A-Frame es accesible para todos: desarrolladores web, entusiastas de Realidad Virtual, artistas, diseñadres, educadores, fabricantes, niños.
 
-:electric_plug: **Entity-Component Architecture**: A-Frame is a powerful
-[three.js] framework, providing a declarative, composable, reusable
+:electric_plug: **Arquitectura entidad-componente**: A-Frame es un framework poderoso
+[three.js] , que proporciona una estructura entidad-componente [ecs] declarativa, reusable, componible, reusable
 [entity-component structure][ecs]. HTML is just the tip of the iceberg;
 developers have unlimited access to JavaScript, DOM APIs, three.js, WebVR, and
 WebGL.
