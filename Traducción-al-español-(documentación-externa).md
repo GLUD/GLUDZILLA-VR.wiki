@@ -1,6 +1,7 @@
 # Inicia con A-Frame
 
 [glitch]: http://glitch.com/~aframe
+[glud]: http://glud.org
 
 Puedes empezar con A-Frame desde un archivo de html común y corriente sin tener que instalar ninguna aplicación adicional. Un buen lugar para comenzar con el desarrollo con esta herramienta es con el ejemplo que realizamos con **[Glitch][glitch]**, que es un editor de código en la web que permite el desarrollo de forma gratuita. También de forma alternativa se puede crear un archivo .html e incluir en el `<head>` CDN de A-Frame.
 
@@ -89,17 +90,14 @@ A-Frame también trabaja en entornos de web de escritorios y teléfonos intelige
 [A-Painter]: https://github.com/aframevr/a-painter
 [Tilt Brush]: https://www.tiltbrush.com/
 
-:zap: **Rendimiento**: A-Frame está optimizado para el ground up for WebVR. While
-A-Frame uses the DOM, its elements don't touch the browser layout engine. 3D
-object updates are all done in memory with little garbage and overhead. The most
-interactive and large scale WebVR applications have been done in A-Frame
-running smoothly at 90fps.
+:zap: **Rendimiento**: A-Frame está optimizado para el ground up for WebVR. Mientras A-Frame usa el DOM,estos elementos no tocan el motor de diseño del navegador. 
+La actualización de los objetos 3D son todos realziados en la memoria con colector de basura  y sobrecarga. La mayor interacción y muy gran escala. Las aplicaciones WebVR más interactivas y de gran escala se han realizado en A-Frame funcionando a 90 fps sin problemas
 
 [inspector]: ./visual-inspector-and-dev-tools.md
 
-:mag: **Visual Inspector**: A-Frame provides a handy built-in [visual 3D
-inspector][inspector]. Open up *any* A-Frame scene, hit `<ctrl> + <alt> + i`,
-and fly around to peek under the hood!
+:mag: **Inspector Visual**: A-Frame proporciona una incorporación practica de [visual 3D
+inspector][inspector].Abrir *cual quier* esscena en A-frame, pulse `<ctrl> + <alt> + i`, y volar alrededor para visualziar debajo de la cupula.
+
 
 ![Inspector](https://cloud.githubusercontent.com/assets/674727/25377018/27be9cce-295b-11e7-9098-3e85ac1fe172.gif)
 
@@ -113,8 +111,10 @@ and fly around to peek under the hood!
 [super hands]: https://github.com/wmurphyrd/aframe-super-hands-component
 [teleportation]: https://github.com/fernandojsg/aframe-teleport-controls
 
-:runner: **Components**: Hit the ground running with A-Frame's core components
-such as geometries, materials, lights, animations, models, raycasters, shadows,
+:runner: **Componentes**: Arranca a toda velocidad con los componentes centrales con A-Frame como las  geometrias , materiales, luces, animaciones, modelos, 
+
+Hit the ground running with A-Frame's core components
+such as geometries, materials, lights, animations, models, raycasters (intersección rayo-superficies),sombras,audio posicioinal, texto, controles para 
 positional audio, text, and controls for most major headsets. Get even further
 from the hundreds of community components including [environment], [state], [particle
 systems], [physics], [multiuser], [oceans], [teleportation], [super hands], and
