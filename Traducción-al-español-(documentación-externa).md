@@ -113,12 +113,11 @@ inspector][inspector].Abrir *cualquier* escena en A-frame, pulse `<ctrl> + <alt>
 
 :runner: **Componentes**: Arranca a toda velocidad con los componentes centrales con A-Frame como las  geometrías , materiales, luces, animaciones, modelos, 
 
-Hit the ground running with A-Frame's core components
-such as geometries, materials, lights, animations, models, raycasters (intersección rayo-superficies),sombras,audio posicioinal, texto, controles para 
-positional audio, text, and controls for most major headsets. Get even further
-from the hundreds of community components including [environment], [state], [particle
-systems], [physics], [multiuser], [oceans], [teleportation], [super hands], and
-[augmented reality].
+Comience a codificar con a A-Frame's con los componentes de el framework 
+tales como figuras geométricas, materiales, luces, animaciones, modelos, raycasters (intersección rayo-superficies),sombras,audio posicioinal, texto, controles pocicionales, texto, 
+y controladores para la mayoría de gafas de realidad virtual. La comunidad a aportado con varios de los componentes como [el medio ambiente],el [estado], [sistemas de particulas],
+ [Físicas], [varios usuarios], [océanos], [tele-transportación], [controles de manos], y
+[realidad aumentada].
 
 :earth_americas: **Probado y escalable**: A-Frame ha sido utilizado por compañías
 como Google, Disney, Samsung, Toyota, Ford, Chevrolet, Amnesty
