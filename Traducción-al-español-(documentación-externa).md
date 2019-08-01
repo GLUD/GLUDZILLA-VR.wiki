@@ -96,7 +96,7 @@ La actualización de los objetos 3D son todos realziados en la memoria con colec
 [inspector]: ./visual-inspector-and-dev-tools.md
 
 :mag: **Inspector Visual**: A-Frame proporciona una incorporación practica de [visual 3D
-inspector][inspector].Abrir *cual quier* esscena en A-frame, pulse `<ctrl> + <alt> + i`, y volar alrededor para visualziar debajo de la cupula.
+inspector][inspector].Abrir *cualquier* escena en A-frame, pulse `<ctrl> + <alt> + i`, y volar alrededor para visualizar debajo de la cúpula.
 
 
 ![Inspector](https://cloud.githubusercontent.com/assets/674727/25377018/27be9cce-295b-11e7-9098-3e85ac1fe172.gif)
@@ -111,7 +111,7 @@ inspector][inspector].Abrir *cual quier* esscena en A-frame, pulse `<ctrl> + <al
 [super hands]: https://github.com/wmurphyrd/aframe-super-hands-component
 [teleportation]: https://github.com/fernandojsg/aframe-teleport-controls
 
-:runner: **Componentes**: Arranca a toda velocidad con los componentes centrales con A-Frame como las  geometrias , materiales, luces, animaciones, modelos, 
+:runner: **Componentes**: Arranca a toda velocidad con los componentes centrales con A-Frame como las  geometrías , materiales, luces, animaciones, modelos, 
 
 Hit the ground running with A-Frame's core components
 such as geometries, materials, lights, animations, models, raycasters (intersección rayo-superficies),sombras,audio posicioinal, texto, controles para 
@@ -120,35 +120,35 @@ from the hundreds of community components including [environment], [state], [par
 systems], [physics], [multiuser], [oceans], [teleportation], [super hands], and
 [augmented reality].
 
-:earth_americas: **Proven and Scalable**: A-Frame has been used by companies
-such as Google, Disney, Samsung, Toyota, Ford, Chevrolet, Amnesty
-International, CERN, NPR, Al Jazeera, The Washington Post, NASA. Companies such
-as Google, Microsoft, Oculus, and Samsung have made contributions to A-Frame.
+:earth_americas: **Probado y escalable**: A-Frame ha sido utilizado por compañías
+como Google, Disney, Samsung, Toyota, Ford, Chevrolet, Amnesty
+International, CERN, NPR, Al Jazeera, The Washington Post, NASA. Algunas de estas
+compañías como Google, Microsoft, Oculus, y Samsung también han hecho contribuciones a
+ A-Frame.
 
-## Off You Go!
+## Inicia!
 
 [Discord]: https://supermedium.com/discord
 
-If it's your first time here, here's a plan for success for getting into
-A-Frame:
+Si es tu primera vez con A-Frame, hay un plan de inicio para ti:
 
-1. For inspiration, check out what other people have built with A-Frame on the
-[Weekly Blog](https://aframe.io/blog/) or [WebVR Directory](https://webvr.directory).
+1. Para inspirarte, podrías mirar lo que otras personas han construido con A-Frame en el
+[Blog](https://aframe.io/blog/) o el [Directorio WebVR](https://webvr.directory).
 
-2. Read through the documentation to get a grasp.
-[Glitch](https://glitch.com/~aframe) is used as a recommended coding playground
-and for examples.
+2. Lee la documentación para entender mejor el código.
+[Glitch](https://glitch.com/~aframe) lo puedes utilizar como un entorno de desarrollo para 
+aplicativos desarrollados con A-Frame.
 
-3. Run through [A-Frame School](https://aframe.io/school/), a brief
-step-by-step visual tutorial.
+3. Ejecuta la escuela de [A-Frame](https://aframe.io/school/), Es un pequeña guía gráfica
+`para el desarrollo paso a paso de entornos con A-Frame.
 
-4. [Join us on Slack](https://aframe.io/slack-invite) or [Discord] and if
-you have any questions, [search and ask on
-StackOverflow](http://stackoverflow.com/questions/ask/?tags=aframe), and
-someone will try to get to you!
+4. [Unetenos a Slack](https://aframe.io/slack-invite) o [Discord] y si tienes
+alguna pregunta, [busca y pregunta en
+StackOverflow](http://stackoverflow.com/questions/ask/?tags=aframe), y alguien intentara
+ayudarte o comunicarse con usted!
 
-5. When you build something, share your project online and we'll try to feature
-it on [*A Week of A-Frame*](https://aframe.io/blog/)!
+5. Cuando crees algo, comparte tu proyecto en la web y podria aparecer en 
+el top semanal de A-Frame [*A Week of A-Frame*](https://aframe.io/blog/)!
 
-And it really helps to have a dig into the fundamentals on JavaScript and
-three.js. Have fun!
+Esto también te ayuda a mejorar tus habilidades de JavaScript y
+three.js. Diviértete!
